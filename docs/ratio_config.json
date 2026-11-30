@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updated_at": "2026-11-30T02:57:49Z",
+  "updated_at": "2026-11-30T07:21:28Z",
   "model_count": 222,
   "data": {
     "billing_expr": {
@@ -95,6 +95,9 @@
       "gpt-image-2.6-flare": "tier(\"standard\", p * 8 + cr * 2 + img * 12.8 + img_cr * 3.2 + c * 48)",
       "gpt-image-2.6-sunburst": "tier(\"standard\", p * 8 + cr * 2 + img * 12.8 + img_cr * 3.2 + c * 48)",
       "grok-4.7": "len \u003c= 200000 ? tier(\"0_200k\", p * 3.2 + c * 9.6 + cr * 0.8) : tier(\"200k_plus\", p * 6.4 + c * 19.2 + cr * 1.6)",
+      "hy-3d-3.1": "tier(\"base\", u(\"credits\") * 0.024)",
+      "hy-3d-3.6": "tier(\"base\", u(\"credits\") * 0.024)",
+      "hy-3d-express": "tier(\"base\", u(\"credits\") * 0.024)",
       "hy3": "tier(\"standard\", p * 0.2 + c * 0.8 + cr * 0.05)",
       "hy4": "tier(\"standard\", p * 1.2 + c * 3.6 + cr * 0.06)",
       "hy4-preview": "tier(\"standard\", p * 1.2 + c * 3.6 + cr * 0.06)",
@@ -237,6 +240,9 @@
       "gpt-image-2.6-flare": "tiered_expr",
       "gpt-image-2.6-sunburst": "tiered_expr",
       "grok-4.7": "tiered_expr",
+      "hy-3d-3.1": "tiered_expr",
+      "hy-3d-3.6": "tiered_expr",
+      "hy-3d-express": "tiered_expr",
       "hy3": "tiered_expr",
       "hy4": "tiered_expr",
       "hy4-preview": "tiered_expr",
@@ -317,9 +323,6 @@
       "happyhorse-1.1-i2v": 0.18,
       "happyhorse-1.1-r2v": 0.18,
       "happyhorse-1.1-t2v": 0.18,
-      "hy-3d-3.1": 0.48,
-      "hy-3d-3.6": 1.32,
-      "hy-3d-express": 0.36,
       "jimeng_realman_avatar_picture_omni_v15": 0.2,
       "jimeng_v30": 0.06,
       "jimeng_v30_1080p": 0.12,

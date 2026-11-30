@@ -84,6 +84,9 @@
   },
   "cny": {
     "billing_expr": {
+      "hy-3d-3.1": "tier(\"base\", u(\"credits\") * 0.12)",
+      "hy-3d-3.6": "tier(\"base\", u(\"credits\") * 0.12)",
+      "hy-3d-express": "tier(\"base\", u(\"credits\") * 0.12)",
       "image-01-live": "tier(\"image\", fixed(0.025)) * image_count",
       "MiniMax-H3": "u(\"resolution\") == \"2K\" ? tier(\"2K\", u(\"seconds\") * 0.8 + u(\"input_video_seconds\") * 0.8 + u(\"input_images\") * 0.2) : tier(\"768P\", u(\"seconds\") * 0.5 + u(\"input_video_seconds\") * 0.5 + u(\"input_images\") * 0.2)",
       "MiniMax-H3-Image": "tier(\"standard\", p * 15 + img * 10 + c * 25)",
@@ -171,6 +174,9 @@
       "z-image-turbo": "u(\"prompt_extend\") == true ? tier(\"prompt_extend\", u(\"image_count\") * 0.2) : tier(\"base\", u(\"image_count\") * 0.1)"
     },
     "billing_mode": {
+      "hy-3d-3.1": "tiered_expr",
+      "hy-3d-3.6": "tiered_expr",
+      "hy-3d-express": "tiered_expr",
       "image-01-live": "tiered_expr",
       "MiniMax-H3": "tiered_expr",
       "MiniMax-H3-Image": "tiered_expr",
@@ -301,9 +307,6 @@
       "happyhorse-1.1-i2v": 0.9,
       "happyhorse-1.1-r2v": 0.9,
       "happyhorse-1.1-t2v": 0.9,
-      "hy-3d-3.1": 2.4,
-      "hy-3d-3.6": 6.6,
-      "hy-3d-express": 1.8,
       "jimeng_realman_avatar_picture_omni_v15": 1.0,
       "jimeng_v30": 0.3,
       "jimeng_v30_1080p": 0.6,
