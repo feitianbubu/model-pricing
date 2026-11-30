@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updated_at": "2026-11-26T14:02:00Z",
-  "model_count": 221,
+  "updated_at": "2026-11-30T02:57:49Z",
+  "model_count": 222,
   "data": {
     "billing_expr": {
       "MiniMax-H3": "u(\"resolution\") == \"2K\" ? tier(\"2K\", u(\"seconds\") * 0.16 + u(\"input_video_seconds\") * 0.16 + u(\"input_images\") * 0.04) : tier(\"768P\", u(\"seconds\") * 0.1 + u(\"input_video_seconds\") * 0.1 + u(\"input_images\") * 0.04)",
@@ -318,6 +318,7 @@
       "happyhorse-1.1-r2v": 0.18,
       "happyhorse-1.1-t2v": 0.18,
       "hy-3d-3.1": 0.48,
+      "hy-3d-3.6": 1.32,
       "hy-3d-express": 0.36,
       "jimeng_realman_avatar_picture_omni_v15": 0.2,
       "jimeng_v30": 0.06,
