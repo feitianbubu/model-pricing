@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updated_at": "2026-12-01T07:31:50Z",
-  "model_count": 230,
+  "updated_at": "2026-12-01T21:31:26Z",
+  "model_count": 229,
   "data": {
     "billing_expr": {
       "MiniMax-H3": "u(\"resolution\") == \"2K\" ? tier(\"2K\", u(\"seconds\") * 0.16 + u(\"input_video_seconds\") * 0.16 + u(\"input_images\") * 0.04) : tier(\"768P\", u(\"seconds\") * 0.1 + u(\"input_video_seconds\") * 0.1 + u(\"input_images\") * 0.04)",
@@ -28,7 +28,6 @@
       "claude-opus-4-8": "tier(\"standard\", p * 8 + c * 40 + cr * 0.8 + cc * 10 + cc1h * 16)",
       "claude-opus-5": "tier(\"standard\", p * 8 + c * 40 + cr * 0.8 + cc * 10 + cc1h * 16)",
       "claude-opus-5-5": "tier(\"standard\", p * 6.4 + c * 32 + cr * 0.32 + cc * 8 + cc1h * 12.8)",
-      "claude-sonnet-4-5-20250929": "tier(\"standard\", p * 4.8 + c * 24 + cr * 0.48 + cc * 6 + cc1h * 9.6)",
       "claude-sonnet-4-6": "tier(\"standard\", p * 4.8 + c * 24 + cr * 0.48 + cc * 6 + cc1h * 9.6)",
       "claude-sonnet-5": "tier(\"standard\", p * 3.2 + c * 16 + cr * 0.32 + cc * 4 + cc1h * 6.4)",
       "claude-sonnet-5-5": "tier(\"standard\", p * 3.2 + c * 16 + cr * 0.16 + cc * 4 + cc1h * 6.4)",
@@ -180,7 +179,6 @@
       "claude-opus-4-8": "tiered_expr",
       "claude-opus-5": "tiered_expr",
       "claude-opus-5-5": "tiered_expr",
-      "claude-sonnet-4-5-20250929": "tiered_expr",
       "claude-sonnet-4-6": "tiered_expr",
       "claude-sonnet-5": "tiered_expr",
       "claude-sonnet-5-5": "tiered_expr",
