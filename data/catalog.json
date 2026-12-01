@@ -264,6 +264,27 @@
       "released_at": "2026-04-24T00:00:00+08:00",
       "source": "https://api-docs.deepseek.com/news/news260424"
     },
+    "dola-seed-2-1-turbo-260628": {
+      "vendor": "字节跳动",
+      "description": "面向编程与 Agent 场景的多模态对话模型，支持深度思考与图文理解，256K 上下文",
+      "tags": "chat,think,vision",
+      "released_at": "2026-07-01T00:00:00+08:00",
+      "source": "BytePlus ModelArk ListFoundationModels CreateTime"
+    },
+    "dola-seedream-5-0-pro-260628": {
+      "vendor": "字节跳动",
+      "description": "旗舰级专业文生图多模态模型，主打精准文字渲染、像素级可控编辑、写实人像与复杂信息可视化，适配商业设计全流程生产",
+      "tags": "image",
+      "released_at": "2026-07-08T00:00:00+08:00",
+      "source": "https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro"
+    },
+    "dola-seedream-5-5-261028": {
+      "vendor": "字节跳动",
+      "description": "图像创作模型，强化多轮精准编辑与局部定位修改，支持原生透明背景（RGBA）出图，图层拆分最多 1 张底图加 99 个图层并可返回富文本 OCR",
+      "tags": "image",
+      "released_at": "2026-10-28T00:00:00+08:00",
+      "source": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing"
+    },
     "doubao-embedding-vision-251215": {
       "vendor": "字节跳动",
       "description": "字节跳动研发的一款多模态向量化模型，能将文本、图片、视频统一转为高维向量，支持中英双语与128K 上下文，主要用于文搜图、图搜图、跨模态语义检索",
@@ -390,6 +411,41 @@
       "tags": "image",
       "released_at": "2026-10-28T00:00:00+08:00",
       "source": "https://www.volcengine.com/docs/82379/1159178"
+    },
+    "dreamina-seedance-2-0-260128": {
+      "vendor": "字节跳动",
+      "description": "工业级多模态视频生成模型，支持文 / 图 / 音 / 视频四模态输入，可生成电影级、多镜头、原生音画同步的高质量视频",
+      "tags": "video",
+      "released_at": "2026-02-12T00:00:00+08:00",
+      "source": "https://finance.sina.com.cn/tech/digi/2026-02-12/doc-inhmpusm3955173.shtml"
+    },
+    "dreamina-seedance-2-0-fast-260128": {
+      "vendor": "字节跳动",
+      "description": "高速版多模态视频生成模型，保持核心画质与音画同步能力的同时生成更快、成本更低，适合轻量化、高并发视频生成场景",
+      "tags": "video",
+      "released_at": "2026-04-14T00:00:00+08:00",
+      "source": "https://www.stdaily.com/web/gdxw/2026-04/14/content_502009.html"
+    },
+    "dreamina-seedance-2-0-mini-260615": {
+      "vendor": "字节跳动",
+      "description": "面向规模化商用的高性价比多模态短音视频生成轻量模型，支持图文视频参考、原生音画同步生成",
+      "tags": "video",
+      "released_at": "2026-06-15T00:00:00+08:00",
+      "source": "https://view.inews.qq.com/a/20260616A02WBW00"
+    },
+    "dreamina-seedance-2-5-260628": {
+      "vendor": "字节跳动",
+      "description": "支持单段原生 30 秒视频输出、最多 50 个多模态参考素材与视频局部编辑，面向内容创作与产业视频生产场景",
+      "tags": "video",
+      "released_at": "2026-07-31T00:00:00+08:00",
+      "source": "https://m.thepaper.cn/newsDetail_forward_33740258"
+    },
+    "dreamina-seedance-2-5-flash-261115": {
+      "vendor": "字节跳动",
+      "description": "轻量版视频生成模型，支持文生视频、首帧与首尾帧生视频、全模态参考、视频编辑和视频延长，单段最长 30 秒，输出 480p 与 720p，成本更低，适合高频批量的视频生成场景",
+      "tags": "video",
+      "released_at": "2026-11-15T00:00:00+08:00",
+      "source": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing"
     },
     "fun-asr-realtime": {
       "vendor": "阿里巴巴",
