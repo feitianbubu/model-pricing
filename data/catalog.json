@@ -631,6 +631,13 @@
       "released_at": "2026-08-26T00:00:00+08:00",
       "source": "https://docs.bigmodel.cn/cn/update/new-releases"
     },
+    "glm-5.4": {
+      "vendor": "智谱",
+      "description": "首款采用 Loop Transformer 架构的旗舰模型，通过循环复用网络层实现更深度推理，原生支持图像、视频与文件输入，具备视觉编程能力，1M 上下文，擅长长链路复杂任务的自主拆解与执行",
+      "tags": "chat,think,vision",
+      "released_at": "2026-12-02T00:00:00+08:00",
+      "source": "https://docs.bigmodel.cn/cn/update/new-releases"
+    },
     "glm-5v-turbo": {
       "vendor": "智谱",
       "description": "智谱首个多模态 Agent 基座模型，面向视觉编程与复杂任务场景深度优化，支持图像、视频、文本与文件等多模态输入，强化视觉理解、长程规划与动作执行能力。相比通用多模态模型，它更适合融入 Agent 工作流，完成「环境感知 → 任务规划 → 执行落地」的完整闭环，让多模态能力从“能看懂”走向“能行动”。",

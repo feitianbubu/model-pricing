@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updated_at": "2026-12-02T00:47:59Z",
-  "model_count": 229,
+  "updated_at": "2026-12-02T06:24:56Z",
+  "model_count": 230,
   "data": {
     "billing_expr": {
       "MiniMax-H3": "u(\"resolution\") == \"2K\" ? tier(\"2K\", u(\"seconds\") * 0.16 + u(\"input_video_seconds\") * 0.16 + u(\"input_images\") * 0.04) : tier(\"768P\", u(\"seconds\") * 0.1 + u(\"input_video_seconds\") * 0.1 + u(\"input_images\") * 0.04)",
@@ -80,6 +80,7 @@
       "glm-5.2": "tier(\"standard\", p * 1.6 + c * 5.6 + cr * 0.4)",
       "glm-5.3": "tier(\"standard\", p * 1.6 + c * 5.6 + cr * 0.4)",
       "glm-5.3-flash": "tier(\"standard\", p * 0.16 + c * 0.56 + cr * 0.046)",
+      "glm-5.4": "tier(\"standard\", p * 1.6 + c * 5.6 + cr * 0.4)",
       "glm-5v-turbo": "len \u003c 32000 ? tier(\"short\", p * 1 + c * 4.4 + cr * 0.24) : tier(\"long\", p * 1.4 + c * 5.2 + cr * 0.36)",
       "gpt-4.1": "tier(\"standard\", p * 3.2 + c * 12.8 + cr * 0.8)",
       "gpt-5.4": "len \u003c= 272000 ? tier(\"0_272k\", p * 4 + c * 24 + cr * 0.4) : tier(\"272k_plus\", p * 8 + c * 36 + cr * 0.8)",
@@ -231,6 +232,7 @@
       "glm-5.2": "tiered_expr",
       "glm-5.3": "tiered_expr",
       "glm-5.3-flash": "tiered_expr",
+      "glm-5.4": "tiered_expr",
       "glm-5v-turbo": "tiered_expr",
       "gpt-4.1": "tiered_expr",
       "gpt-5.4": "tiered_expr",
