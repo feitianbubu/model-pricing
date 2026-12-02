@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updated_at": "2026-12-01T21:31:26Z",
+  "updated_at": "2026-12-02T00:47:59Z",
   "model_count": 229,
   "data": {
     "billing_expr": {
@@ -85,7 +85,7 @@
       "gpt-5.4": "len \u003c= 272000 ? tier(\"0_272k\", p * 4 + c * 24 + cr * 0.4) : tier(\"272k_plus\", p * 8 + c * 36 + cr * 0.8)",
       "gpt-5.4-mini": "tier(\"standard\", p * 1.2 + c * 7.2 + cr * 0.12)",
       "gpt-5.5": "len \u003c= 272000 ? tier(\"0_272k\", p * 8 + c * 48 + cr * 0.8) : tier(\"272k_plus\", p * 16 + c * 72 + cr * 1.6)",
-      "gpt-5.6-sol": "len \u003c= 272000 ? tier(\"0_272k\", p * 6.4 + c * 32 + cr * 0.64 + cc * 8 + cc12h * 16) : tier(\"272k_plus\", p * 12.8 + c * 48 + cr * 1.28 + cc * 16 + cc12h * 32)",
+      "gpt-5.6-sol": "len \u003c= 272000 ? tier(\"0_272k\", p * 8 + c * 48 + cr * 0.8 + cc * 10 + cc12h * 20) : tier(\"272k_plus\", p * 16 + c * 72 + cr * 1.6 + cc * 20 + cc12h * 40)",
       "gpt-5.6-terra": "len \u003c= 272000 ? tier(\"0_272k\", p * 3.2 + c * 19.2 + cr * 0.32 + cc * 4 + cc12h * 8) : tier(\"272k_plus\", p * 6.4 + c * 28.8 + cr * 0.64 + cc * 8 + cc12h * 16)",
       "gpt-6-astra": "len \u003c= 272000 ? tier(\"0_272k\", p * 16 + c * 80 + cr * 1.6 + cc * 20 + cc12h * 40) : tier(\"272k_plus\", p * 32 + c * 120 + cr * 3.2 + cc * 40 + cc12h * 80)",
       "gpt-6-luna": "len \u003c= 272000 ? tier(\"0_272k\", p * 0.16 + c * 0.8 + cr * 0.016 + cc * 0.2 + cc12h * 0.4) : tier(\"272k_plus\", p * 0.32 + c * 1.2 + cr * 0.032 + cc * 0.4 + cc12h * 0.8)",
