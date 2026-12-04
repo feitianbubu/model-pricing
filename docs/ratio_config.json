@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updated_at": "2026-12-02T06:24:56Z",
-  "model_count": 230,
+  "updated_at": "2026-12-04T01:11:16Z",
+  "model_count": 231,
   "data": {
     "billing_expr": {
       "MiniMax-H3": "u(\"resolution\") == \"2K\" ? tier(\"2K\", u(\"seconds\") * 0.16 + u(\"input_video_seconds\") * 0.16 + u(\"input_images\") * 0.04) : tier(\"768P\", u(\"seconds\") * 0.1 + u(\"input_video_seconds\") * 0.1 + u(\"input_images\") * 0.04)",
@@ -15,6 +15,7 @@
       "MiniMax-M2.7": "tier(\"standard\", p * 0.42 + c * 1.68 + cr * 0.084 + cc * 0.525)",
       "MiniMax-M3": "len \u003c= 512000 ? tier(\"short\", p * 0.42 + c * 1.68 + cr * 0.084) : tier(\"long\", p * 0.84 + c * 3.36 + cr * 0.168)",
       "MiniMax-M3.1-Flash": "tier(\"standard\", p * 0.2 + c * 0.8 + cr * 0.02)",
+      "MiniMax-M4": "tier(\"standard\", p * 1 + c * 4 + cr * 0.06)",
       "MultiLanguageOCR": "tier(\"base\", u(\"image_count\") * 0.003)",
       "S2V-01": "tier(\"base\", u(\"seconds\") * 0.1)",
       "claude-fable-5": "tier(\"standard\", p * 16 + c * 80 + cr * 1.6 + cc * 20 + cc1h * 32)",
@@ -167,6 +168,7 @@
       "MiniMax-M2.7": "tiered_expr",
       "MiniMax-M3": "tiered_expr",
       "MiniMax-M3.1-Flash": "tiered_expr",
+      "MiniMax-M4": "tiered_expr",
       "MultiLanguageOCR": "tiered_expr",
       "S2V-01": "tiered_expr",
       "claude-fable-5": "tiered_expr",
