@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updated_at": "2026-12-05T01:45:41Z",
+  "updated_at": "2026-12-07T13:49:35Z",
   "model_count": 232,
   "data": {
     "billing_expr": {
@@ -102,6 +102,8 @@
       "gpt-image-2.5-sunburst": "tier(\"standard\", p * 8 + cr * 2 + img * 12.8 + img_cr * 3.2 + c * 48)",
       "gpt-image-2.6-flare": "tier(\"standard\", p * 8 + cr * 2 + img * 12.8 + img_cr * 3.2 + c * 48)",
       "gpt-image-2.6-sunburst": "tier(\"standard\", p * 8 + cr * 2 + img * 12.8 + img_cr * 3.2 + c * 48)",
+      "gpt-realtime-2.1": "tier(\"standard\", p * 6.4 + c * 38.4 + cr * 0.64 + ai * 51.2 + ao * 102.4)",
+      "gpt-realtime-2.1-mini": "tier(\"standard\", p * 0.96 + c * 3.84 + cr * 0.096 + ai * 16 + ao * 32)",
       "grok-4.7": "len \u003c= 200000 ? tier(\"0_200k\", p * 3.2 + c * 9.6 + cr * 0.8) : tier(\"200k_plus\", p * 6.4 + c * 19.2 + cr * 1.6)",
       "hy-3d-3.1": "tier(\"base\", u(\"credits\") * 0.024)",
       "hy-3d-3.6": "tier(\"base\", u(\"credits\") * 0.024)",
@@ -256,6 +258,8 @@
       "gpt-image-2.5-sunburst": "tiered_expr",
       "gpt-image-2.6-flare": "tiered_expr",
       "gpt-image-2.6-sunburst": "tiered_expr",
+      "gpt-realtime-2.1": "tiered_expr",
+      "gpt-realtime-2.1-mini": "tiered_expr",
       "grok-4.7": "tiered_expr",
       "hy-3d-3.1": "tiered_expr",
       "hy-3d-3.6": "tiered_expr",
