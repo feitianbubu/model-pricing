@@ -196,9 +196,9 @@
       "wan2.7-t2v": "u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.6) : tier(\"1080P\", u(\"seconds\") * 1)",
       "wan3.0-video": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"seconds\") * 0.3) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.6) : tier(\"1080P\", u(\"seconds\") * 1.2)",
       "wan3.0-video-prime": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"seconds\") * 0.45) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.9) : tier(\"1080P\", u(\"seconds\") * 1.8)",
-      "wand-vega-video-1.0-lite": "tier(\"base\", u(\"tokens\") * 0.00001)",
-      "wand-vega-video-1.5-flash": "tier(\"base\", u(\"tokens\") * 0.00001)",
-      "wand-vega-video-1.5-pro": "tier(\"base\", u(\"tokens\") * 0.00001)",
+      "wand-vega-video-1.0-lite": "tier(\"base\", u(\"tokens\") * 10 / 1000000)",
+      "wand-vega-video-1.5-flash": "tier(\"base\", u(\"tokens\") * 10 / 1000000)",
+      "wand-vega-video-1.5-pro": "tier(\"base\", u(\"tokens\") * 10 / 1000000)",
       "z-image-turbo": "u(\"prompt_extend\") == true ? tier(\"prompt_extend\", u(\"image_count\") * 0.2) : tier(\"base\", u(\"image_count\") * 0.1)"
     },
     "billing_mode": {
