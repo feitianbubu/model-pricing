@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updated_at": "2026-12-07T13:49:35Z",
-  "model_count": 232,
+  "updated_at": "2026-12-08T14:39:57Z",
+  "model_count": 237,
   "data": {
     "billing_expr": {
       "MiniMax-H3": "u(\"resolution\") == \"2K\" ? tier(\"2K\", u(\"seconds\") * 0.16 + u(\"input_video_seconds\") * 0.16 + u(\"input_images\") * 0.04) : tier(\"768P\", u(\"seconds\") * 0.1 + u(\"input_video_seconds\") * 0.1 + u(\"input_images\") * 0.04)",
@@ -44,6 +44,7 @@
       "doubao-seed-2-1-lite-260915": "tier(\"standard\", p * 0.16 + ai * 2.4 + c * 0.54 + cr * 0.032)",
       "doubao-seed-2-1-pro-260628": "tier(\"standard\", p * 1.2 + c * 6 + cr * 0.24)",
       "doubao-seed-2-1-pro-260915": "tier(\"standard\", p * 1.2 + c * 6 + cr * 0.24)",
+      "doubao-seed-audio-1-5-261128": "u(\"task_type\") == \"video_reference_to_audio\" ? tier(\"video_reference_to_audio\", u(\"seconds\") * 1.2 / 60) : u(\"task_type\") == \"video_dubbing\" ? tier(\"video_dubbing\", u(\"seconds\") * 0.8 / 60) : u(\"task_type\") == \"audio_separation\" ? tier(\"audio_separation\", u(\"seconds\") * 0.07 / 60) : u(\"task_type\") == \"reference_to_audio\" ? tier(\"reference_to_audio\", u(\"seconds\") * 0.2 / 60) : tier(\"text_to_audio\", u(\"seconds\") * 0.2 / 60)",
       "doubao-seed-evolving": "tier(\"standard\", p * 1.2 + c * 6 + cr * 0.24)",
       "doubao-seedance-2-0-260128": "u(\"resolution\") == \"480p\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"480p·none\", u(\"tokens\") * 9.2 / 1000000) : u(\"resolution\") == \"480p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"480p·video\", u(\"tokens\") * 5.6 / 1000000) : u(\"resolution\") == \"720p\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"720p·none\", u(\"tokens\") * 9.2 / 1000000) : u(\"resolution\") == \"720p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"720p·video\", u(\"tokens\") * 5.6 / 1000000) : u(\"resolution\") == \"1080p\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"1080p·none\", u(\"tokens\") * 10.2 / 1000000) : u(\"resolution\") == \"1080p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"1080p·video\", u(\"tokens\") * 6.2 / 1000000) : u(\"resolution\") == \"4k\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"4k·none\", u(\"tokens\") * 5.2 / 1000000) : tier(\"4k·video\", u(\"tokens\") * 3.2 / 1000000)",
       "doubao-seedance-2-0-fast-260128": "u(\"resolution\") == \"480p\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"480p·none\", u(\"tokens\") * 7.4 / 1000000) : u(\"resolution\") == \"480p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"480p·video\", u(\"tokens\") * 4.4 / 1000000) : u(\"resolution\") == \"720p\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"720p·none\", u(\"tokens\") * 7.4 / 1000000) : u(\"resolution\") == \"720p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"720p·video\", u(\"tokens\") * 4.4 / 1000000) : u(\"resolution\") == \"1080p\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"1080p·none\", u(\"tokens\") * 7.4 / 1000000) : u(\"resolution\") == \"1080p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"1080p·video\", u(\"tokens\") * 4.4 / 1000000) : u(\"resolution\") == \"4k\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"4k·none\", u(\"tokens\") * 7.4 / 1000000) : tier(\"4k·video\", u(\"tokens\") * 4.4 / 1000000)",
@@ -105,6 +106,7 @@
       "gpt-realtime-2.1": "tier(\"standard\", p * 6.4 + c * 38.4 + cr * 0.64 + ai * 51.2 + ao * 102.4)",
       "gpt-realtime-2.1-mini": "tier(\"standard\", p * 0.96 + c * 3.84 + cr * 0.096 + ai * 16 + ao * 32)",
       "grok-4.7": "len \u003c= 200000 ? tier(\"0_200k\", p * 3.2 + c * 9.6 + cr * 0.8) : tier(\"200k_plus\", p * 6.4 + c * 19.2 + cr * 1.6)",
+      "happywan": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"seconds\") * 0.06) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.12) : tier(\"1080P\", u(\"seconds\") * 0.24)",
       "hy-3d-3.1": "tier(\"base\", u(\"credits\") * 0.024)",
       "hy-3d-3.6": "tier(\"base\", u(\"credits\") * 0.024)",
       "hy-3d-express": "tier(\"base\", u(\"credits\") * 0.024)",
@@ -157,6 +159,9 @@
       "wan2.7-t2v": "u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.12) : tier(\"1080P\", u(\"seconds\") * 0.2)",
       "wan3.0-video": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"seconds\") * 0.06) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.12) : tier(\"1080P\", u(\"seconds\") * 0.24)",
       "wan3.0-video-prime": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"seconds\") * 0.09) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.18) : tier(\"1080P\", u(\"seconds\") * 0.36)",
+      "wand-vega-video-1.0-lite": "tier(\"base\", u(\"tokens\") * 2 / 1000000)",
+      "wand-vega-video-1.5-flash": "tier(\"base\", u(\"tokens\") * 2 / 1000000)",
+      "wand-vega-video-1.5-pro": "tier(\"base\", u(\"tokens\") * 2 / 1000000)",
       "z-image-turbo": "u(\"prompt_extend\") == true ? tier(\"prompt_extend\", u(\"image_count\") * 0.04) : tier(\"base\", u(\"image_count\") * 0.02)"
     },
     "billing_mode": {
@@ -200,6 +205,7 @@
       "doubao-seed-2-1-lite-260915": "tiered_expr",
       "doubao-seed-2-1-pro-260628": "tiered_expr",
       "doubao-seed-2-1-pro-260915": "tiered_expr",
+      "doubao-seed-audio-1-5-261128": "tiered_expr",
       "doubao-seed-evolving": "tiered_expr",
       "doubao-seedance-2-0-260128": "tiered_expr",
       "doubao-seedance-2-0-fast-260128": "tiered_expr",
@@ -261,6 +267,7 @@
       "gpt-realtime-2.1": "tiered_expr",
       "gpt-realtime-2.1-mini": "tiered_expr",
       "grok-4.7": "tiered_expr",
+      "happywan": "tiered_expr",
       "hy-3d-3.1": "tiered_expr",
       "hy-3d-3.6": "tiered_expr",
       "hy-3d-express": "tiered_expr",
@@ -313,6 +320,9 @@
       "wan2.7-t2v": "tiered_expr",
       "wan3.0-video": "tiered_expr",
       "wan3.0-video-prime": "tiered_expr",
+      "wand-vega-video-1.0-lite": "tiered_expr",
+      "wand-vega-video-1.5-flash": "tiered_expr",
+      "wand-vega-video-1.5-pro": "tiered_expr",
       "z-image-turbo": "tiered_expr"
     },
     "completion_ratio": {
