@@ -325,7 +325,7 @@
     "doubao-seed-audio-1-5-261128": {
       "vendor": "字节跳动",
       "description": "字节跳动专业级多模态音频生成模型，可基于文本、参考音频、参考视频或图片生成含对白、音效、环境声与配乐的完整音频，支持音频分轨与 30 语种视频翻配，单次最长 6 分钟",
-      "tags": "tts,second",
+      "tags": "audio",
       "released_at": "2026-11-30T00:00:00+08:00",
       "source": "https://ark.volcengine.com/region:cn-beijing/docs/seed-audio-1-5"
     },
