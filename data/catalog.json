@@ -1664,6 +1664,13 @@
       "released_at": "2026-08-20T00:00:00+08:00",
       "source": "https://help.aliyun.com/zh/model-studio/newly-released-models"
     },
+    "wand-vega-video-1.0-lite": {
+      "vendor": "Tencent",
+      "description": "腾讯 WAND-Vega 视频生成轻量版，支持文生视频、首尾帧图生视频与参考图/视频/音频生视频，输出 768P、1080P、2K、4K，时长 4–15 秒，输入视频与输出视频按秒同价计费",
+      "tags": "video",
+      "released_at": "2026-09-17T00:00:00+08:00",
+      "source": "https://cloud.tencent.com/document/product/1823/138195"
+    },
     "whisper-1": {
       "vendor": "OpenAI",
       "description": "Whisper 可以将语音转录为文本，并将多种语言翻译成英语",
