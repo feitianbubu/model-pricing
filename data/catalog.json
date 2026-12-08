@@ -1671,6 +1671,20 @@
       "released_at": "2026-09-17T00:00:00+08:00",
       "source": "https://cloud.tencent.com/document/product/1823/138195"
     },
+    "wand-vega-video-1.5-flash": {
+      "vendor": "Tencent",
+      "description": "腾讯 WAND-Vega 1.5 视频生成快速版，支持文生视频、首尾帧图生视频与参考图/视频/音频生视频，输出 480P 至 4K，时长 4–30 秒或由模型自动决定",
+      "tags": "video",
+      "released_at": "2026-12-08T00:00:00+08:00",
+      "source": "https://cloud.tencent.com/document/product/1823/138195"
+    },
+    "wand-vega-video-1.5-pro": {
+      "vendor": "Tencent",
+      "description": "腾讯 WAND-Vega 1.5 视频生成专业版，支持文生视频、首尾帧图生视频、参考图/视频/音频生视频，输出 480P 至 4K，时长 4–30 秒或由模型自动决定",
+      "tags": "video",
+      "released_at": "2026-12-08T00:00:00+08:00",
+      "source": "https://cloud.tencent.com/document/product/1823/138195"
+    },
     "whisper-1": {
       "vendor": "OpenAI",
       "description": "Whisper 可以将语音转录为文本，并将多种语言翻译成英语",
