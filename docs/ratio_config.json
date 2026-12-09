@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updated_at": "2026-12-09T00:57:07Z",
-  "model_count": 238,
+  "updated_at": "2026-12-09T01:15:20Z",
+  "model_count": 237,
   "data": {
     "billing_expr": {
       "MiniMax-H3": "u(\"resolution\") == \"2K\" ? tier(\"2K\", u(\"seconds\") * 0.16 + u(\"input_video_seconds\") * 0.16 + u(\"input_images\") * 0.04) : tier(\"768P\", u(\"seconds\") * 0.1 + u(\"input_video_seconds\") * 0.1 + u(\"input_images\") * 0.04)",
@@ -333,7 +333,6 @@
       "gpt-5-search-api": 8,
       "gpt-realtime-2.1": 2,
       "gpt-realtime-2.1-mini": 2,
-      "nano-banana": 100,
       "qwen3-asr-flash-realtime": 0,
       "qwen3-tts-flash": 0,
       "volc.seedasr.sauc.duration": 0
@@ -404,7 +403,6 @@
       "gpt-realtime-2.1-mini": 8,
       "hitem3d-2-0-251223": 8,
       "hyper3d-gen2-260112": 6,
-      "nano-banana": 0.24,
       "omni-moderation-latest": 0.1,
       "qwen3-asr-flash-realtime": 33,
       "qwen3-rerank": 0.05,

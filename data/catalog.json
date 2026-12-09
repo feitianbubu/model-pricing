@@ -1160,13 +1160,6 @@
       "released_at": "2026-04-10T00:00:00+08:00",
       "source": "https://news.aibase.com/news/27025"
     },
-    "nano-banana": {
-      "vendor": "Google",
-      "description": "Nano Banana（Gemini 2.5 Flash Image）主打自然语言精准修图、跨轮次稳定保持人物主体一致性",
-      "tags": "image",
-      "retired_at": "2027-03-15T00:00:00+08:00",
-      "deprecation_note": "上游计划下线，请升级至 gemini-3.1-flash-lite-image，详见 https://ai.google.dev/gemini-api/docs/deprecations"
-    },
     "omni-moderation-latest": {
       "vendor": "OpenAI",
       "description": "OpenAI 基于 GPT-4o 的多模态内容审核模型，支持文本与图像的有害内容检测，覆盖暴力、自残、性内容等 13 个分类，多语言表现显著提升",

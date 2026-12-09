@@ -4,7 +4,6 @@
     "gpt-5-search-api": 1,
     "gpt-realtime-2.1": 25.6,
     "gpt-realtime-2.1-mini": 8,
-    "nano-banana": 0.24,
     "omni-moderation-latest": 0.1,
     "whisper-1": 4,
     "wiki": 0.01,
@@ -14,8 +13,7 @@
     "gpt-4o-transcribe": 4,
     "gpt-5-search-api": 8,
     "gpt-realtime-2.1": 2,
-    "gpt-realtime-2.1-mini": 2,
-    "nano-banana": 100
+    "gpt-realtime-2.1-mini": 2
   },
   "cache_ratio": {},
   "model_price": {
