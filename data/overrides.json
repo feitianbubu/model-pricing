@@ -107,6 +107,8 @@
     "billing_expr": {
       "happywan": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"seconds\") * 0.3) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.6) : tier(\"1080P\", u(\"seconds\") * 1.2)",
       "happywan-prime": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"seconds\") * 0.45) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.9) : tier(\"1080P\", u(\"seconds\") * 1.8)",
+      "happywan-prime-us": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"seconds\") * 0.45) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.9) : tier(\"1080P\", u(\"seconds\") * 1.8)",
+      "happywan-us": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"seconds\") * 0.3) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.6) : tier(\"1080P\", u(\"seconds\") * 1.2)",
       "hy-3d-3.1": "tier(\"base\", u(\"credits\") * 0.12)",
       "hy-3d-3.6": "tier(\"base\", u(\"credits\") * 0.12)",
       "hy-3d-express": "tier(\"base\", u(\"credits\") * 0.12)",
@@ -206,6 +208,8 @@
     "billing_mode": {
       "happywan": "tiered_expr",
       "happywan-prime": "tiered_expr",
+      "happywan-prime-us": "tiered_expr",
+      "happywan-us": "tiered_expr",
       "hy-3d-3.1": "tiered_expr",
       "hy-3d-3.6": "tiered_expr",
       "hy-3d-express": "tiered_expr",
