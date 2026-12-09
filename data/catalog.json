@@ -568,6 +568,13 @@
       "description": "Google 于 2026‑10‑06 发布的高效率图像生成与对话式编辑模型，作为 Nano Banana 2 的迭代版本，在维持 Flash 级速度与成本优势的同时，提升画质、提示词遵从度、多轮角色一致性、文本渲染等能力，最高支持 4K 输出、14 张参考图融合与搜索接地能力",
       "tags": "image"
     },
+    "gemini-nano-banana-3": {
+      "vendor": "Google",
+      "description": "图像生成与编辑模型，支持透明背景、图层分解、分层 SVG 与对象分割，最高 8K 输出与直接放大",
+      "tags": "image",
+      "released_at": "2026-12-08T00:00:00-08:00",
+      "source": "https://docs.cloud.google.com/gemini/platform/models/gemini/nano-banana-3"
+    },
     "gemini-omni-1.1-flash-preview": {
       "vendor": "Google",
       "description": "Google Gemini Omni 1.1 Flash 预览版，Vertex Interactions API 上的快速对话式视频生成与编辑模型，支持文生/图生视频、视频延长与首尾帧插值，生成 3–10 秒带音频视频，输出 360p/720p/1080p/4K",

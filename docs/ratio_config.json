@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updated_at": "2026-12-08T14:39:57Z",
-  "model_count": 237,
+  "updated_at": "2026-12-09T00:57:07Z",
+  "model_count": 238,
   "data": {
     "billing_expr": {
       "MiniMax-H3": "u(\"resolution\") == \"2K\" ? tier(\"2K\", u(\"seconds\") * 0.16 + u(\"input_video_seconds\") * 0.16 + u(\"input_images\") * 0.04) : tier(\"768P\", u(\"seconds\") * 0.1 + u(\"input_video_seconds\") * 0.1 + u(\"input_images\") * 0.04)",
@@ -72,6 +72,7 @@
       "gemini-4-hydrogen": "tier(\"standard\", p * 2.4 + c * 12 + cr * 0.12 + ai * 2.4)",
       "gemini-4-neon": "tier(\"standard\", p * 4.8 + c * 24 + cr * 0.24 + ai * 4.8)",
       "gemini-nano-banana-2.1": "tier(\"standard\", p * 2.4 + c * 48)",
+      "gemini-nano-banana-3": "tier(\"standard\", p * 2.4 + c * 48)",
       "gemini-omni-1.1-flash-preview": "tier(\"standard\", u(\"input_tokens\") * 2.4 / 1000000 + u(\"output_tokens\") * 14.4 / 1000000 + u(\"video_tokens\") * 28 / 1000000)",
       "gemini-omni-1.2-flash": "tier(\"standard\", u(\"input_tokens\") * 2.4 / 1000000 + u(\"output_tokens\") * 14.4 / 1000000 + u(\"video_tokens\") * 19.2 / 1000000)",
       "glm-4.6": "tier(\"standard\", p * 0.96 + c * 3.52 + cr * 0.176)",
@@ -233,6 +234,7 @@
       "gemini-4-hydrogen": "tiered_expr",
       "gemini-4-neon": "tiered_expr",
       "gemini-nano-banana-2.1": "tiered_expr",
+      "gemini-nano-banana-3": "tiered_expr",
       "gemini-omni-1.1-flash-preview": "tiered_expr",
       "gemini-omni-1.2-flash": "tiered_expr",
       "glm-4.6": "tiered_expr",
