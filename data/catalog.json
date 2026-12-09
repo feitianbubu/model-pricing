@@ -888,6 +888,13 @@
       "released_at": "2026-12-07T00:00:00+08:00",
       "source": "https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference"
     },
+    "happywan-prime": {
+      "vendor": "阿里巴巴",
+      "description": "HappyWan 优速版，能力与标准版一致、任务完成更快，支持文生视频、首帧/尾帧/首尾帧图生视频、参考生视频、视频编辑与延长，输出 480P/720P/1080P、最长 45 秒并可带音频",
+      "tags": "video",
+      "released_at": "2026-12-07T00:00:00+08:00",
+      "source": "https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference"
+    },
     "hitem3d-2-0-251223": {
       "vendor": "字节跳动",
       "description": "采用多视图引导一体化 PBR 纹理生成，自动补全模型盲区结构与贴图，输出拓扑干净、适配 3D 打印与渲染的工业级带贴图三维资产，擅长机甲、人像、生物高细节资产批量生成",

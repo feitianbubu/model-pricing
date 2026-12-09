@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updated_at": "2026-12-09T01:15:20Z",
-  "model_count": 237,
+  "updated_at": "2026-12-09T02:50:22Z",
+  "model_count": 238,
   "data": {
     "billing_expr": {
       "MiniMax-H3": "u(\"resolution\") == \"2K\" ? tier(\"2K\", u(\"seconds\") * 0.16 + u(\"input_video_seconds\") * 0.16 + u(\"input_images\") * 0.04) : tier(\"768P\", u(\"seconds\") * 0.1 + u(\"input_video_seconds\") * 0.1 + u(\"input_images\") * 0.04)",
@@ -108,6 +108,7 @@
       "gpt-realtime-2.1-mini": "tier(\"standard\", p * 0.96 + c * 3.84 + cr * 0.096 + ai * 16 + ao * 32)",
       "grok-4.7": "len \u003c= 200000 ? tier(\"0_200k\", p * 3.2 + c * 9.6 + cr * 0.8) : tier(\"200k_plus\", p * 6.4 + c * 19.2 + cr * 1.6)",
       "happywan": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"seconds\") * 0.06) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.12) : tier(\"1080P\", u(\"seconds\") * 0.24)",
+      "happywan-prime": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"seconds\") * 0.09) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.18) : tier(\"1080P\", u(\"seconds\") * 0.36)",
       "hy-3d-3.1": "tier(\"base\", u(\"credits\") * 0.024)",
       "hy-3d-3.6": "tier(\"base\", u(\"credits\") * 0.024)",
       "hy-3d-express": "tier(\"base\", u(\"credits\") * 0.024)",
@@ -270,6 +271,7 @@
       "gpt-realtime-2.1-mini": "tiered_expr",
       "grok-4.7": "tiered_expr",
       "happywan": "tiered_expr",
+      "happywan-prime": "tiered_expr",
       "hy-3d-3.1": "tiered_expr",
       "hy-3d-3.6": "tiered_expr",
       "hy-3d-express": "tiered_expr",
