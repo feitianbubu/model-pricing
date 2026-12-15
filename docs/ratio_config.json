@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updated_at": "2026-12-12T01:43:04Z",
-  "model_count": 241,
+  "updated_at": "2026-12-15T02:04:15Z",
+  "model_count": 242,
   "data": {
     "billing_expr": {
       "MiniMax-H3": "u(\"resolution\") == \"2K\" ? tier(\"2K\", u(\"seconds\") * 0.16 + u(\"input_video_seconds\") * 0.16 + u(\"input_images\") * 0.04) : tier(\"768P\", u(\"seconds\") * 0.1 + u(\"input_video_seconds\") * 0.1 + u(\"input_images\") * 0.04)",
@@ -117,6 +117,7 @@
       "hy-3d-express": "tier(\"base\", u(\"credits\") * 0.024)",
       "hy3": "tier(\"standard\", p * 0.2 + c * 0.8 + cr * 0.05)",
       "hy4": "tier(\"standard\", p * 1.2 + c * 3.6 + cr * 0.06)",
+      "hy4-flash": "tier(\"standard\", p * 0.1 + c * 0.4 + cr * 0.004)",
       "hy4-preview": "tier(\"standard\", p * 1.2 + c * 3.6 + cr * 0.06)",
       "image-01-live": "tier(\"image\", fixed(0.005)) * image_count",
       "jev-1.13.0": "tier(\"base\", u(\"input_tokens\") * 0.0672 / 1000000)",
@@ -283,6 +284,7 @@
       "hy-3d-express": "tiered_expr",
       "hy3": "tiered_expr",
       "hy4": "tiered_expr",
+      "hy4-flash": "tiered_expr",
       "hy4-preview": "tiered_expr",
       "image-01-live": "tiered_expr",
       "jev-1.13.0": "tiered_expr",

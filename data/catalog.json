@@ -608,6 +608,8 @@
       "description": "智谱 AI 开源的30B 总参、3B 激活 MoE 架构大模型，兼顾强代码与推理能力、低显存占用，支持 200k 上下文，可本地高效部署。",
       "tags": "chat,think",
       "released_at": "2026-01-19T00:00:00+08:00",
+      "retired_at": "2026-12-30T00:00:00+08:00",
+      "deprecation_note": "智谱官方服务持续限流，调用成功率无法保证，请升级至 glm-5.3-flash",
       "source": "https://docs.bigmodel.cn/cn/update/new-releases"
     },
     "glm-5": {
@@ -949,6 +951,8 @@
       "description": "腾讯混元2026 年 7 月发布、采用 295B 总参 / 21B 激活 MoE 混合专家架构、支持 256K 超长上下文、主打 Agent 与代码生产力、高性价比且开源商用的新一代旗舰大模型",
       "tags": "chat,think",
       "released_at": "2026-07-06T00:00:00+08:00",
+      "retired_at": "2026-12-30T00:00:00+08:00",
+      "deprecation_note": "腾讯云计划下线，请升级至 hy4-flash，详见 https://cloud.tencent.com/announce/detail/2602",
       "source": "https://www.ithome.com/0/973/106.htm"
     },
     "hy4": {
@@ -956,6 +960,13 @@
       "description": "770B 总参、49B 激活的 MoE 旗舰大模型，支持 1M 上下文，强化 Agent 与长程生产力任务，具备视觉理解与 Computer Use 能力",
       "tags": "chat,think,vision",
       "released_at": "2026-11-04T00:00:00+08:00",
+      "source": "https://cloud.tencent.com/document/product/1823/130675"
+    },
+    "hy4-flash": {
+      "vendor": "Tencent",
+      "description": "224B 总参、12B 激活的轻量 MoE 模型，支持 1M 上下文，主打低价高速，是 hy3 的官方替代",
+      "tags": "chat,think",
+      "released_at": "2026-11-16T00:00:00+08:00",
       "source": "https://cloud.tencent.com/document/product/1823/130675"
     },
     "hy4-preview": {
