@@ -953,6 +953,13 @@
       "released_at": "2026-11-27T00:00:00+08:00",
       "source": "https://cloud.tencent.com/document/product/1823/141364"
     },
+    "hy-3d-3.6-flash": {
+      "vendor": "Tencent",
+      "description": "3.6 快速版 3D 生成模型，支持文生、单图与多视图输入，几何约 20 秒、纹理约 60 秒完成，耗时与价格约为标准版三分之一，适合批量资产生产与在线预览",
+      "tags": "3d",
+      "released_at": "2026-12-15T00:00:00+08:00",
+      "source": "https://cloud.tencent.com/document/product/1823/142355"
+    },
     "hy-3d-express": {
       "vendor": "Tencent",
       "description": "混元生 3D 极速版）2025-09-16 正式上线，轻量化加速 3D 生成接口，90 秒内完成文 / 单图生成 3D 模型，功能精简，适合创意草稿与快速预览场景",

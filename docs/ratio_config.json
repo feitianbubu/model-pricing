@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updated_at": "2026-12-16T02:43:37Z",
-  "model_count": 245,
+  "updated_at": "2026-12-16T11:13:40Z",
+  "model_count": 246,
   "data": {
     "billing_expr": {
       "MiniMax-H3": "u(\"resolution\") == \"2K\" ? tier(\"2K\", u(\"seconds\") * 0.16 + u(\"input_video_seconds\") * 0.16 + u(\"input_images\") * 0.04) : tier(\"768P\", u(\"seconds\") * 0.1 + u(\"input_video_seconds\") * 0.1 + u(\"input_images\") * 0.04)",
@@ -116,6 +116,7 @@
       "happywan-us": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"seconds\") * 0.06) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.12) : tier(\"1080P\", u(\"seconds\") * 0.24)",
       "hy-3d-3.1": "tier(\"base\", u(\"credits\") * 0.024)",
       "hy-3d-3.6": "tier(\"base\", u(\"credits\") * 0.024)",
+      "hy-3d-3.6-flash": "tier(\"base\", u(\"credits\") * 0.024)",
       "hy-3d-express": "tier(\"base\", u(\"credits\") * 0.024)",
       "hy3": "tier(\"standard\", p * 0.2 + c * 0.8 + cr * 0.05)",
       "hy4": "tier(\"standard\", p * 1.2 + c * 3.6 + cr * 0.06)",
@@ -286,6 +287,7 @@
       "happywan-us": "tiered_expr",
       "hy-3d-3.1": "tiered_expr",
       "hy-3d-3.6": "tiered_expr",
+      "hy-3d-3.6-flash": "tiered_expr",
       "hy-3d-express": "tiered_expr",
       "hy3": "tiered_expr",
       "hy4": "tiered_expr",
