@@ -222,6 +222,13 @@
       "released_at": "2026-09-28T00:00:00-07:00",
       "source": "https://www.anthropic.com/claude-sonnet-5-5"
     },
+    "coze-2-2-turbo-261215": {
+      "vendor": "字节跳动",
+      "description": "Coze 系列首款模型，面向企业生产场景，主打 Coding 与 Agent，支持深度思考与文本、图像、视频、音频多模态理解，1M 上下文，Token 效率更高",
+      "tags": "chat,think,vision",
+      "released_at": "2026-12-15T00:00:00+08:00",
+      "source": "https://www.volcengine.com/docs/82379/1159178"
+    },
     "deepseek-fetch": {
       "vendor": "DeepSeek",
       "description": "深度求索网页抓取 API，抓取单个公开网页并以 Markdown 返回正文，未返回内容不计费",
@@ -321,6 +328,13 @@
       "tags": "chat,think,vision",
       "released_at": "2026-09-16T00:00:00+08:00",
       "source": "https://ark.volcengine.com/region:cn-beijing/model/detail?Id=doubao-seed-2-1-lite"
+    },
+    "doubao-seed-2-2-turbo-261215": {
+      "vendor": "字节跳动",
+      "description": "字节 Seed 新一代通用模型，强化 Agent 任务规划与工具调用、办公与知识工作及多模态理解，支持深度思考与文本、图像、视频、音频输入，1M 上下文，单位任务成本更低",
+      "tags": "chat,think,vision",
+      "released_at": "2026-12-15T00:00:00+08:00",
+      "source": "https://www.volcengine.com/docs/82379/1159178"
     },
     "doubao-seed-audio-1-5-261128": {
       "vendor": "字节跳动",
