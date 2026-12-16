@@ -1078,6 +1078,13 @@
       "released_at": "2026-10-15T00:00:00+08:00",
       "source": "https://klingai.com/dev/model-release/kling-4"
     },
+    "kling-4.5-preview": {
+      "vendor": "快手",
+      "description": "视频生成预览版，单次生成 3-45 秒视频，支持文生、首尾帧图生，可先出 480p 样片再转 1080p 正片",
+      "tags": "video",
+      "released_at": "2026-12-15T00:00:00+08:00",
+      "source": "https://klingai.com/document-api/updates/api"
+    },
     "kling-v3": {
       "vendor": "快手",
       "description": "快手 2026 年 2 月推出的原生音画同步 AI 视频生成模型，支持最长 15 秒多镜头叙事、4K 分辨率与强角色一致性，含标准版与 Omni 多模态版",
