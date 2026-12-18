@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updated_at": "2026-12-17T02:07:42Z",
-  "model_count": 246,
+  "updated_at": "2026-12-18T09:50:28Z",
+  "model_count": 244,
   "data": {
     "billing_expr": {
       "MiniMax-H3": "u(\"resolution\") == \"2K\" ? tier(\"2K\", u(\"seconds\") * 0.16 + u(\"input_video_seconds\") * 0.16 + u(\"input_images\") * 0.04) : tier(\"768P\", u(\"seconds\") * 0.1 + u(\"input_video_seconds\") * 0.1 + u(\"input_images\") * 0.04)",
@@ -11,8 +11,6 @@
       "MiniMax-Hailuo-2.3": "u(\"resolution\") == \"1080P\" ? tier(\"1080P\", u(\"seconds\") * 0.11668) : tier(\"768P\", u(\"seconds\") * 0.08)",
       "MiniMax-M2": "tier(\"standard\", p * 0.42 + c * 1.68 + cr * 0.042 + cc * 0.525)",
       "MiniMax-M2.1": "tier(\"standard\", p * 0.42 + c * 1.68 + cr * 0.042 + cc * 0.525)",
-      "MiniMax-M2.5": "tier(\"standard\", p * 0.42 + c * 1.68 + cr * 0.042 + cc * 0.525)",
-      "MiniMax-M2.7": "tier(\"standard\", p * 0.42 + c * 1.68 + cr * 0.084 + cc * 0.525)",
       "MiniMax-M3": "len \u003c= 512000 ? tier(\"short\", p * 0.42 + c * 1.68 + cr * 0.084) : tier(\"long\", p * 0.84 + c * 3.36 + cr * 0.168)",
       "MiniMax-M3.1-Flash": "tier(\"standard\", p * 0.2 + c * 0.8 + cr * 0.02)",
       "MiniMax-M4": "tier(\"standard\", p * 1 + c * 4 + cr * 0.06)",
@@ -182,8 +180,6 @@
       "MiniMax-Hailuo-2.3": "tiered_expr",
       "MiniMax-M2": "tiered_expr",
       "MiniMax-M2.1": "tiered_expr",
-      "MiniMax-M2.5": "tiered_expr",
-      "MiniMax-M2.7": "tiered_expr",
       "MiniMax-M3": "tiered_expr",
       "MiniMax-M3.1-Flash": "tiered_expr",
       "MiniMax-M4": "tiered_expr",
