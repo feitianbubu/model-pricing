@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updated_at": "2026-12-18T09:50:28Z",
-  "model_count": 244,
+  "updated_at": "2026-12-18T11:16:13Z",
+  "model_count": 246,
   "data": {
     "billing_expr": {
       "MiniMax-H3": "u(\"resolution\") == \"2K\" ? tier(\"2K\", u(\"seconds\") * 0.16 + u(\"input_video_seconds\") * 0.16 + u(\"input_images\") * 0.04) : tier(\"768P\", u(\"seconds\") * 0.1 + u(\"input_video_seconds\") * 0.1 + u(\"input_images\") * 0.04)",
@@ -57,6 +57,8 @@
       "dreamina-seedance-2-0-mini-260615": "u(\"resolution\") == \"480p\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"480p·none\", u(\"tokens\") * 5.6 / 1000000) : u(\"resolution\") == \"480p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"480p·video\", u(\"tokens\") * 3.36 / 1000000) : u(\"resolution\") == \"720p\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"720p·none\", u(\"tokens\") * 5.6 / 1000000) : u(\"resolution\") == \"720p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"720p·video\", u(\"tokens\") * 3.36 / 1000000) : u(\"resolution\") == \"1080p\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"1080p·none\", u(\"tokens\") * 5.6 / 1000000) : u(\"resolution\") == \"1080p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"1080p·video\", u(\"tokens\") * 3.36 / 1000000) : u(\"resolution\") == \"4k\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"4k·none\", u(\"tokens\") * 5.6 / 1000000) : tier(\"4k·video\", u(\"tokens\") * 3.36 / 1000000)",
       "dreamina-seedance-2-5-260628": "u(\"resolution\") == \"480p\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"480p·none\", u(\"tokens\") * 17.12 / 1000000) : u(\"resolution\") == \"480p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"480p·video\", u(\"tokens\") * 10.24 / 1000000) : u(\"resolution\") == \"720p\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"720p·none\", u(\"tokens\") * 17.12 / 1000000) : u(\"resolution\") == \"720p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"720p·video\", u(\"tokens\") * 10.24 / 1000000) : u(\"resolution\") == \"1080p\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"1080p·none\", u(\"tokens\") * 18.72 / 1000000) : u(\"resolution\") == \"1080p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"1080p·video\", u(\"tokens\") * 11.2 / 1000000) : u(\"resolution\") == \"4k\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"4k·none\", u(\"tokens\") * 7.52 / 1000000) : tier(\"4k·video\", u(\"tokens\") * 4.64 / 1000000)",
       "dreamina-seedance-2-5-flash-261115": "u(\"resolution\") == \"480p\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"480p·none\", u(\"tokens\") * 11.2 / 1000000) : u(\"resolution\") == \"480p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"480p·video\", u(\"tokens\") * 6.88 / 1000000) : u(\"resolution\") == \"720p\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"720p·none\", u(\"tokens\") * 11.2 / 1000000) : u(\"resolution\") == \"720p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"720p·video\", u(\"tokens\") * 6.88 / 1000000) : u(\"resolution\") == \"1080p\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"1080p·none\", u(\"tokens\") * 11.2 / 1000000) : u(\"resolution\") == \"1080p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"1080p·video\", u(\"tokens\") * 6.88 / 1000000) : u(\"resolution\") == \"4k\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"4k·none\", u(\"tokens\") * 11.2 / 1000000) : tier(\"4k·video\", u(\"tokens\") * 6.88 / 1000000)",
+      "dreamina-seedance-2-6-261215": "u(\"resolution\") == \"720p\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"720p·none\", u(\"tokens\") * 18.08 / 1000000) : u(\"resolution\") == \"720p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"720p·video\", u(\"tokens\") * 10.88 / 1000000) : u(\"resolution\") == \"1080p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"1080p·video\", u(\"tokens\") * 11.84 / 1000000) : u(\"resolution\") == \"4k\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"4k·none\", u(\"tokens\") * 8 / 1000000) : u(\"resolution\") == \"4k\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"4k·video\", u(\"tokens\") * 4.96 / 1000000) : tier(\"1080p·none\", u(\"tokens\") * 19.84 / 1000000)",
+      "dreamina-seedance-2-6-flash-261215": "u(\"resolution\") == \"720p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"720p·video\", u(\"tokens\") * 4.32 / 1000000) : u(\"resolution\") == \"1080p\" \u0026\u0026 u(\"video_input\") == \"none\" ? tier(\"1080p·none\", u(\"tokens\") * 6.4 / 1000000) : u(\"resolution\") == \"1080p\" \u0026\u0026 u(\"video_input\") == \"video\" ? tier(\"1080p·video\", u(\"tokens\") * 3.84 / 1000000) : tier(\"720p·none\", u(\"tokens\") * 7.2 / 1000000)",
       "gemini-3-flash-preview": "tier(\"standard\", p * 0.8 + c * 4.8 + cr * 0.08 + ai * 1.6)",
       "gemini-3-pro-image": "tier(\"standard\", p * 3.2 + c * 192)",
       "gemini-3.1-flash-image": "tier(\"standard\", p * 0.8 + c * 96)",
@@ -226,6 +228,8 @@
       "dreamina-seedance-2-0-mini-260615": "tiered_expr",
       "dreamina-seedance-2-5-260628": "tiered_expr",
       "dreamina-seedance-2-5-flash-261115": "tiered_expr",
+      "dreamina-seedance-2-6-261215": "tiered_expr",
+      "dreamina-seedance-2-6-flash-261215": "tiered_expr",
       "gemini-3-flash-preview": "tiered_expr",
       "gemini-3-pro-image": "tiered_expr",
       "gemini-3.1-flash-image": "tiered_expr",

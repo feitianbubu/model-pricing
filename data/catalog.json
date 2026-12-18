@@ -468,6 +468,20 @@
       "released_at": "2026-11-15T00:00:00+08:00",
       "source": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing"
     },
+    "dreamina-seedance-2-6-261215": {
+      "vendor": "字节跳动",
+      "description": "旗舰视频生成模型，高速动作更真实、画面更精致、提示词遵循更准确，支持文生视频、首帧与首尾帧生视频、全模态参考、视频编辑和视频延长，单段最长 30 秒，输出 720p、1080p 与 4K",
+      "tags": "video",
+      "released_at": "2026-12-18T00:00:00+08:00",
+      "source": "https://ai.byteplus.com/ark/region:ap-southeast-1/model/detail?Id=dreamina-seedance-2-6"
+    },
+    "dreamina-seedance-2-6-flash-261215": {
+      "vendor": "字节跳动",
+      "description": "轻量版视频生成模型，生成更快、成本更低，支持文生视频、首帧与首尾帧生视频、全模态参考、视频编辑和视频延长，单段最长 30 秒，输出 720p 与 1080p",
+      "tags": "video",
+      "released_at": "2026-12-18T00:00:00+08:00",
+      "source": "https://ai.byteplus.com/ark/region:ap-southeast-1/model/detail?Id=dreamina-seedance-2-6-flash"
+    },
     "fun-asr-realtime": {
       "vendor": "阿里巴巴",
       "description": "阿里云百炼通义实验室推出的流式实时语音识别模型，依托 WebSocket 双工流式传输实现百毫秒级低延迟转写，支持 30 种语言、16 种方言，具备上下文纠错、热词定制、VAD 智能断句、字级时间戳输出能力，适配直播字幕、实时会议、在线语音通话等云端实时音频识别场景",
