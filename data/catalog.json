@@ -598,6 +598,13 @@
       "released_at": "2026-11-18T00:00:00-08:00",
       "source": "https://aistudio.google.com/docs/changelog"
     },
+    "gemini-helium": {
+      "vendor": "Google",
+      "description": "兼顾智能、速度与效率的高性价比模型，默认思考强度即可达到 Hydrogen 最高档水平且输出 token 更少，适合大批量编码、文档分析、视频理解与并行子智能体，支持 100 万 token 上下文与五档思考强度",
+      "tags": "chat,think,vision",
+      "released_at": "2026-12-18T00:00:00-08:00",
+      "source": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium"
+    },
     "gemini-nano-banana-2.1": {
       "vendor": "Google",
       "description": "Google 于 2026‑10‑06 发布的高效率图像生成与对话式编辑模型，作为 Nano Banana 2 的迭代版本，在维持 Flash 级速度与成本优势的同时，提升画质、提示词遵从度、多轮角色一致性、文本渲染等能力，最高支持 4K 输出、14 张参考图融合与搜索接地能力",
