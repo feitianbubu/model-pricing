@@ -986,6 +986,8 @@
       "description": "腾讯混元 2026 年 1 月 16 日推出的生产级高精度 AI 3D 生成模型，支持文生 3D、图生 3D、八视图重建与单几何白模生成，几何结构与纹理细节相比前代显著提升",
       "tags": "3d",
       "released_at": "2026-01-16T00:00:00+08:00",
+      "retired_at": "2027-01-04T00:00:00+08:00",
+      "deprecation_note": "腾讯云计划下线，请升级至 hy-3d-3.6，详见 https://cloud.tencent.com/announce/detail/2617",
       "source": "https://cloud.tencent.com/document/product/1804/120694"
     },
     "hy-3d-3.6": {
