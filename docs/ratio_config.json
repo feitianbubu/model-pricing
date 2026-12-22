@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updated_at": "2026-12-22T00:59:31Z",
+  "updated_at": "2026-12-22T04:44:36Z",
   "model_count": 249,
   "data": {
     "billing_expr": {
@@ -165,6 +165,7 @@
       "viduq3-pro": "tier(\"base\", u(\"credits\") * 0.00625)",
       "viduq3-turbo": "tier(\"base\", u(\"credits\") * 0.00625)",
       "viduq4-preview": "tier(\"base\", u(\"credits\") * 0.00625)",
+      "volc.seedasr.auc": "tier(\"standard\", p * 0.16 / 0.0036)",
       "wan2.5-i2v-preview": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"seconds\") * 0.06) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.12) : tier(\"1080P\", u(\"seconds\") * 0.2)",
       "wan2.6-i2v": "u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.12) : tier(\"1080P\", u(\"seconds\") * 0.2)",
       "wan2.6-t2v": "u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.12) : tier(\"1080P\", u(\"seconds\") * 0.2)",
@@ -341,6 +342,7 @@
       "viduq3-pro": "tiered_expr",
       "viduq3-turbo": "tiered_expr",
       "viduq4-preview": "tiered_expr",
+      "volc.seedasr.auc": "tiered_expr",
       "wan2.5-i2v-preview": "tiered_expr",
       "wan2.6-i2v": "tiered_expr",
       "wan2.6-t2v": "tiered_expr",
@@ -440,7 +442,6 @@
       "seed-tts-2.0": 30,
       "speech-2.8-hd": 35,
       "speech-2.8-turbo": 20,
-      "volc.seedasr.auc": 64,
       "volc.seedasr.sauc.duration": 125,
       "whisper-1": 4,
       "wiki": 0.01,
