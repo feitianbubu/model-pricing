@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updated_at": "2026-12-20T17:18:22Z",
-  "model_count": 247,
+  "updated_at": "2026-12-22T00:59:31Z",
+  "model_count": 249,
   "data": {
     "billing_expr": {
       "MiniMax-H3": "u(\"resolution\") == \"2K\" ? tier(\"2K\", u(\"seconds\") * 0.16 + u(\"input_video_seconds\") * 0.16 + u(\"input_images\") * 0.04) : tier(\"768P\", u(\"seconds\") * 0.1 + u(\"input_video_seconds\") * 0.1 + u(\"input_images\") * 0.04)",
@@ -27,9 +27,11 @@
       "claude-opus-4-8": "tier(\"standard\", p * 8 + c * 40 + cr * 0.8 + cc * 10 + cc1h * 16)",
       "claude-opus-5": "tier(\"standard\", p * 8 + c * 40 + cr * 0.8 + cc * 10 + cc1h * 16)",
       "claude-opus-5-5": "tier(\"standard\", p * 6.4 + c * 32 + cr * 0.32 + cc * 8 + cc1h * 12.8)",
+      "claude-opus-5-6": "tier(\"standard\", p * 6.4 + c * 32 + cr * 0.32 + cc * 8 + cc1h * 12.8)",
       "claude-sonnet-4-6": "tier(\"standard\", p * 4.8 + c * 24 + cr * 0.48 + cc * 6 + cc1h * 9.6)",
       "claude-sonnet-5": "tier(\"standard\", p * 3.2 + c * 16 + cr * 0.32 + cc * 4 + cc1h * 6.4)",
       "claude-sonnet-5-5": "tier(\"standard\", p * 3.2 + c * 16 + cr * 0.16 + cc * 4 + cc1h * 6.4)",
+      "claude-sonnet-5-6": "tier(\"standard\", p * 3.2 + c * 16 + cr * 0.16 + cc * 4 + cc1h * 6.4)",
       "coze-2-2-turbo-261215": "tier(\"standard\", p * 0.6 + ai * 9 + c * 3 + cr * 0.03)",
       "deepseek-fetch": "tier(\"request\", fixed(0.001))",
       "deepseek-flash": "(tier(\"base\", p * 0.2 + c * 0.8 + cr * 0.004)) * (weekday(\"Asia/Shanghai\") \u003e= 1 \u0026\u0026 weekday(\"Asia/Shanghai\") \u003c= 5 \u0026\u0026 hour(\"Asia/Shanghai\") \u003e= 9 \u0026\u0026 hour(\"Asia/Shanghai\") \u003c 12 ? 2 : 1) * (weekday(\"Asia/Shanghai\") \u003e= 1 \u0026\u0026 weekday(\"Asia/Shanghai\") \u003c= 5 \u0026\u0026 hour(\"Asia/Shanghai\") \u003e= 14 \u0026\u0026 hour(\"Asia/Shanghai\") \u003c 18 ? 2 : 1)",
@@ -201,9 +203,11 @@
       "claude-opus-4-8": "tiered_expr",
       "claude-opus-5": "tiered_expr",
       "claude-opus-5-5": "tiered_expr",
+      "claude-opus-5-6": "tiered_expr",
       "claude-sonnet-4-6": "tiered_expr",
       "claude-sonnet-5": "tiered_expr",
       "claude-sonnet-5-5": "tiered_expr",
+      "claude-sonnet-5-6": "tiered_expr",
       "coze-2-2-turbo-261215": "tiered_expr",
       "deepseek-fetch": "tiered_expr",
       "deepseek-flash": "tiered_expr",

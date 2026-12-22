@@ -191,6 +191,13 @@
       "released_at": "2026-09-22T00:00:00-07:00",
       "source": "https://www.anthropic.com/claude-opus-5-5"
     },
+    "claude-opus-5-6": {
+      "vendor": "Anthropic",
+      "description": "面向长时间自主编码与知识工作的 Opus 旗舰模型，1M 上下文、最大输出 128K，思考常开并以五档 effort 调节，价格与 Opus 5.5 持平",
+      "tags": "chat,think,vision",
+      "released_at": "2026-12-21T00:00:00-08:00",
+      "source": "https://platform.claude.com/docs/en/models/opus-5-6/overview"
+    },
     "claude-sonnet-4-5-20250929": {
       "vendor": "Anthropic",
       "description": "Anthropic2025 年 9 月 29 日推出的混合推理均衡旗舰模型，200K 上下文窗口，代码、长时智能体与计算机操作能力大幅强化，定价与前代 Sonnet 4 持平，兼顾推理精度、响应速度与调用成本",
@@ -221,6 +228,13 @@
       "tags": "chat,think,vision",
       "released_at": "2026-09-28T00:00:00-07:00",
       "source": "https://www.anthropic.com/claude-sonnet-5-5"
+    },
+    "claude-sonnet-5-6": {
+      "vendor": "Anthropic",
+      "description": "兼顾速度与智能的中端主力模型，适合边界清晰的编码、Agent 与企业任务，1M 上下文、最大输出 128K，思考常开并以五档 effort 调节",
+      "tags": "chat,think,vision",
+      "released_at": "2026-12-21T00:00:00-08:00",
+      "source": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview"
     },
     "coze-2-2-turbo-261215": {
       "vendor": "字节跳动",
