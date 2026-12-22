@@ -206,7 +206,6 @@
       "viduq3-pro": "tier(\"base\", u(\"credits\") * 0.03125)",
       "viduq3-turbo": "tier(\"base\", u(\"credits\") * 0.03125)",
       "viduq4-preview": "tier(\"base\", u(\"credits\") * 0.03125)",
-      "volc.seedasr.auc": "tier(\"standard\", p * 0.8 / 0.0036)",
       "wan2.5-i2v-preview": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"seconds\") * 0.3) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.6) : tier(\"1080P\", u(\"seconds\") * 1)",
       "wan2.6-i2v": "u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.6) : tier(\"1080P\", u(\"seconds\") * 1)",
       "wan2.6-t2v": "u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.6) : tier(\"1080P\", u(\"seconds\") * 1)",
@@ -317,7 +316,6 @@
       "viduq3-pro": "tiered_expr",
       "viduq3-turbo": "tiered_expr",
       "viduq4-preview": "tiered_expr",
-      "volc.seedasr.auc": "tiered_expr",
       "wan2.5-i2v-preview": "tiered_expr",
       "wan2.6-i2v": "tiered_expr",
       "wan2.6-t2v": "tiered_expr",
@@ -346,6 +344,7 @@
       "seed-tts-2.0": 150,
       "speech-2.8-hd": 175,
       "speech-2.8-turbo": 100,
+      "volc.seedasr.auc": 112,
       "volc.seedasr.sauc.duration": 625
     },
     "completion_ratio": {
