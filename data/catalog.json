@@ -243,6 +243,14 @@
       "released_at": "2026-12-15T00:00:00+08:00",
       "source": "https://www.volcengine.com/docs/82379/1159178"
     },
+    "decision-model": {
+      "vendor": "阿里巴巴",
+      "description": "阿里云百炼面向高频业务判断的结构化决策模型，可根据文本、图片或业务状态并行完成分类、是非判断与评分，不生成文本，直接返回结果及概率分布",
+      "tags": "systemone",
+      "endpoints": "{\n  \"systemone\": {\n    \"path\": \"/v1/systemone\",\n    \"method\": \"POST\"\n  }\n}",
+      "released_at": "2026-11-25T00:00:00+08:00",
+      "source": "https://help.aliyun.com/zh/model-studio/decision-model-api"
+    },
     "deepseek-fetch": {
       "vendor": "DeepSeek",
       "description": "深度求索网页抓取 API，抓取单个公开网页并以 Markdown 返回正文，未返回内容不计费",

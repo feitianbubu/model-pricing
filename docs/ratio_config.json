@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updated_at": "2026-12-23T00:51:17Z",
-  "model_count": 249,
+  "updated_at": "2026-12-23T04:22:54Z",
+  "model_count": 250,
   "data": {
     "billing_expr": {
       "MiniMax-H3": "u(\"resolution\") == \"2K\" ? tier(\"2K\", u(\"seconds\") * 0.16 + u(\"input_video_seconds\") * 0.16 + u(\"input_images\") * 0.04) : tier(\"768P\", u(\"seconds\") * 0.1 + u(\"input_video_seconds\") * 0.1 + u(\"input_images\") * 0.04)",
@@ -33,6 +33,7 @@
       "claude-sonnet-5-5": "tier(\"standard\", p * 3.2 + c * 16 + cr * 0.16 + cc * 4 + cc1h * 6.4)",
       "claude-sonnet-5-6": "tier(\"standard\", p * 3.2 + c * 16 + cr * 0.16 + cc * 4 + cc1h * 6.4)",
       "coze-2-2-turbo-261215": "tier(\"standard\", p * 0.6 + ai * 9 + c * 3 + cr * 0.03)",
+      "decision-model": "tier(\"base\", u(\"input_tokens\") * 0.06 / 1000000)",
       "deepseek-fetch": "tier(\"request\", fixed(0.001))",
       "deepseek-flash": "(tier(\"base\", p * 0.2 + c * 0.8 + cr * 0.004)) * (weekday(\"Asia/Shanghai\") \u003e= 1 \u0026\u0026 weekday(\"Asia/Shanghai\") \u003c= 5 \u0026\u0026 hour(\"Asia/Shanghai\") \u003e= 9 \u0026\u0026 hour(\"Asia/Shanghai\") \u003c 12 ? 2 : 1) * (weekday(\"Asia/Shanghai\") \u003e= 1 \u0026\u0026 weekday(\"Asia/Shanghai\") \u003c= 5 \u0026\u0026 hour(\"Asia/Shanghai\") \u003e= 14 \u0026\u0026 hour(\"Asia/Shanghai\") \u003c 18 ? 2 : 1)",
       "deepseek-search": "tier(\"request\", fixed(0.001))",
@@ -209,6 +210,7 @@
       "claude-sonnet-5-5": "tiered_expr",
       "claude-sonnet-5-6": "tiered_expr",
       "coze-2-2-turbo-261215": "tiered_expr",
+      "decision-model": "tiered_expr",
       "deepseek-fetch": "tiered_expr",
       "deepseek-flash": "tiered_expr",
       "deepseek-search": "tiered_expr",
