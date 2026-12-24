@@ -1,7 +1,7 @@
 {
   "success": true,
-  "updated_at": "2026-12-23T14:59:50Z",
-  "model_count": 251,
+  "updated_at": "2026-12-24T10:40:55Z",
+  "model_count": 247,
   "data": {
     "billing_expr": {
       "MiniMax-H3": "u(\"resolution\") == \"2K\" ? tier(\"2K\", u(\"seconds\") * 0.16 + u(\"input_video_seconds\") * 0.16 + u(\"input_images\") * 0.04) : tier(\"768P\", u(\"seconds\") * 0.1 + u(\"input_video_seconds\") * 0.1 + u(\"input_images\") * 0.04)",
@@ -42,7 +42,6 @@
       "deepseek-v4-pro": "(tier(\"base\", p * 0.9 + c * 2.7 + cr * 0.03)) * (weekday(\"Asia/Shanghai\") \u003e= 1 \u0026\u0026 weekday(\"Asia/Shanghai\") \u003c= 5 \u0026\u0026 hour(\"Asia/Shanghai\") \u003e= 9 \u0026\u0026 hour(\"Asia/Shanghai\") \u003c 12 ? 2 : 1) * (weekday(\"Asia/Shanghai\") \u003e= 1 \u0026\u0026 weekday(\"Asia/Shanghai\") \u003c= 5 \u0026\u0026 hour(\"Asia/Shanghai\") \u003e= 14 \u0026\u0026 hour(\"Asia/Shanghai\") \u003c 18 ? 2 : 1)",
       "dola-seed-2-1-turbo-260628": "tier(\"standard\", p * 0.8 + c * 4 + cr * 0.16)",
       "dola-seedream-5-5-261028": "tier(\"base\", u(\"images_up_to_1_5k\") * 0.032 + u(\"images_above_1_5k\") * 0.056 + u(\"images_above_2k\") * 0.1264 + u(\"input_images\") * 0.0128)",
-      "doubao-seed-2-0-pro-260215": "len \u003c= 32000 ? tier(\"short\", p * 0.64 + c * 3.2 + cr * 0.128) : len \u003c= 128000 ? tier(\"mid\", p * 0.96 + c * 4.8 + cr * 0.192) : tier(\"long\", p * 1.92 + c * 9.6 + cr * 0.384)",
       "doubao-seed-2-1-lite-260915": "tier(\"standard\", p * 0.16 + ai * 2.4 + c * 0.54 + cr * 0.032)",
       "doubao-seed-2-1-pro-260628": "tier(\"standard\", p * 1.2 + c * 6 + cr * 0.24)",
       "doubao-seed-2-1-pro-260915": "tier(\"standard\", p * 1.2 + c * 6 + cr * 0.24)",
@@ -220,7 +219,6 @@
       "deepseek-v4-pro": "tiered_expr",
       "dola-seed-2-1-turbo-260628": "tiered_expr",
       "dola-seedream-5-5-261028": "tiered_expr",
-      "doubao-seed-2-0-pro-260215": "tiered_expr",
       "doubao-seed-2-1-lite-260915": "tiered_expr",
       "doubao-seed-2-1-pro-260628": "tiered_expr",
       "doubao-seed-2-1-pro-260915": "tiered_expr",
@@ -376,9 +374,6 @@
       "animate-anyone-template-gen2": 0.016,
       "charge": 0.2,
       "dola-seedream-5-0-pro-260628": 0.144,
-      "doubao-seedream-4-0-250828": 0.04,
-      "doubao-seedream-4-5-251128": 0.05,
-      "doubao-seedream-5-0-260128": 0.044,
       "doubao-seedream-5-0-pro-260628": 0.12,
       "emo-detect-v1": 0.0008,
       "emo-v1": 0.016,
