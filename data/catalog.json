@@ -1137,6 +1137,13 @@
       "released_at": "2026-10-24T00:00:00+08:00",
       "source": "https://platform.kimi.com/docs/guide/kimi-k3-1-pro-quickstart.md"
     },
+    "kimi-k3.2-flash": {
+      "vendor": "Moonshot",
+      "description": "首个 Flash 档模型，主打速度、成本与性能的平衡，支持 100 万 token 上下文、原生图片与视频输入和工具调用，始终开启思考并可调推理强度，适合文档处理、信息抽取等高频任务与实时助手、浏览器操作等低延迟场景",
+      "tags": "chat,think,vision",
+      "released_at": "2026-12-22T00:00:00+08:00",
+      "source": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart.md"
+    },
     "kling-4.0": {
       "vendor": "快手",
       "description": "快手可灵新一代视频生成模型，单次原生生成 3-30 秒带立体声的音画视频，支持文生、图生、最多 10 张关键帧、全能参考(图片/视频/主体/音色)与视频编辑",
