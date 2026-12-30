@@ -154,6 +154,8 @@
       "icon": "Claude.Color",
       "tags": "chat,vision",
       "released_at": "2025-11-24T00:00:00-08:00",
+      "retired_at": "2027-01-22T00:00:00+08:00",
+      "deprecation_note": "Anthropic 计划下线，请升级至 claude-opus-5-6，详见 https://platform.claude.com/docs/en/about-claude/model-deprecations",
       "source": "https://platform.claude.com/docs/en/release-notes/overview"
     },
     "claude-opus-4-6": {
@@ -592,6 +594,8 @@
       "description": "谷歌于2026 年 8 月 13 日发布、主打编程与智能体任务的多模态高速主力模型，支持最高 100 万上下文窗口，具备可调推理模式，相较前代代码能力显著增强且定价更低",
       "tags": "chat,think,vision",
       "released_at": "2026-08-13T00:00:00-07:00",
+      "retired_at": "2027-01-28T00:00:00+08:00",
+      "deprecation_note": "Google 计划下线，请升级至 gemini-4-hydrogen，详见 https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
       "source": "https://ai.google.dev/gemini-api/docs/changelog"
     },
     "gemini-3.8-flash": {
@@ -651,6 +655,8 @@
       "description": "Google Gemini Omni 1.1 Flash 预览版，Vertex Interactions API 上的快速对话式视频生成与编辑模型，支持文生/图生视频、视频延长与首尾帧插值，生成 3–10 秒带音频视频，输出 360p/720p/1080p/4K",
       "tags": "video",
       "released_at": "2026-08-27T00:00:00-07:00",
+      "retired_at": "2027-01-28T00:00:00+08:00",
+      "deprecation_note": "Google 计划下线，请升级至 gemini-omni-1.2-flash，详见 https://docs.cloud.google.com/gemini/platform/models/gemini/omni-1-1-flash",
       "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/omni-1-1-flash"
     },
     "gemini-omni-1.2-flash": {
@@ -738,6 +744,8 @@
       "icon": "OpenAI.Color",
       "tags": "chat,vision",
       "released_at": "2025-04-14T00:00:00-07:00",
+      "retired_at": "2027-01-14T00:00:00+08:00",
+      "deprecation_note": "OpenAI 计划下线，请升级至 gpt-6-luna，详见 https://developers.openai.com/api/docs/deprecations",
       "source": "https://openai.com/index/gpt-4-1/"
     },
     "gpt-4o-transcribe": {
@@ -1389,6 +1397,8 @@
       "description": "原生视觉语言系列Plus模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。在多项任务评测中，3.5系列均展现出与当前顶尖前沿模型相媲美的卓越性能，模型效果在纯文本与多模态方面相较3系列均实现飞跃式进步。",
       "tags": "chat,think,vision",
       "released_at": "2026-02-15T00:00:00+08:00",
+      "retired_at": "2027-01-19T10:00:00+08:00",
+      "deprecation_note": "阿里云百炼计划下线，请升级至 qwen3.8-flash，详见 https://www.aliyun.com/notice/118728",
       "source": "https://help.aliyun.com/zh/model-studio/newly-released-models"
     },
     "qwen3.6-plus": {
