@@ -1343,6 +1343,13 @@
       "released_at": "2026-07-20T00:00:00+08:00",
       "source": "https://help.aliyun.com/zh/model-studio/newly-released-models"
     },
+    "qwen-image-3.5": {
+      "vendor": "阿里巴巴",
+      "description": "生成与编辑一体的图像模型，单次最多 10 张参考图，可直接输出透明背景的 RGBA 图像，多轮连续编辑保持像素级一致，推理速度较上一代提升",
+      "tags": "image",
+      "released_at": "2026-12-30T00:00:00+08:00",
+      "source": "https://help.aliyun.com/zh/model-studio/qwen-image-3-5"
+    },
     "qwen3-asr-flash": {
       "vendor": "阿里巴巴",
       "description": "阿里通义基于 Qwen3-Omni 打造、支持 Prompt 上下文优化、可识 11 国语言 + 方言与带伴奏歌曲的高性能闭源语音转文字模型, 25token/秒",
