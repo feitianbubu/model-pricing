@@ -1122,13 +1122,17 @@
     "kimi-k2.6": {
       "vendor": "Moonshot",
       "description": "Moonshot AI 旗舰模型,采用原生多模态架构(支持文本/图像/视频),具备长链代码编写、深度思考推理、工具调用等能力,支持 256K 上下文窗口和自动缓存。行业领先（SOTA）的代码、长程任务执行和 Agent 集群能力。",
-      "tags": "chat,think,vision"
+      "tags": "chat,think,vision",
+      "retired_at": "2026-12-31T00:00:00+08:00",
+      "deprecation_note": "Moonshot 已下线，请升级至 kimi-k3.1-pro，详见 https://platform.kimi.com/docs/models"
     },
     "kimi-k2.7-code": {
       "vendor": "Moonshot",
       "description": "月之暗面（Moonshot AI）于 2026 年 6 月 12 日发布并开源的编程专用大模型，基于 MoE 架构（1T 总参、32B 激活），256k 上下文，主打长代码理解与智能体任务",
       "tags": "chat,think",
       "released_at": "2026-06-12T00:00:00+08:00",
+      "retired_at": "2026-12-31T00:00:00+08:00",
+      "deprecation_note": "Moonshot 已下线，请升级至 kimi-k3.1-pro，详见 https://platform.kimi.com/docs/models",
       "source": "https://platform.kimi.com/docs/changelog"
     },
     "kimi-k3": {
