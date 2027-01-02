@@ -108,7 +108,7 @@
   "cny": {
     "billing_expr": {
       "happywan": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"seconds\") * 0.3) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.6) : tier(\"1080P\", u(\"seconds\") * 1.2)",
-      "happywan-prime": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"seconds\") * 0.45) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.9) : tier(\"1080P\", u(\"seconds\") * 1.8)",
+      "happywan-prime": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"input_seconds\") * 0.27 + u(\"output_seconds\") * 0.45) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"input_seconds\") * 0.54 + u(\"output_seconds\") * 0.9) : u(\"resolution\") == \"1080P\" ? tier(\"1080P\", u(\"input_seconds\") * 1.08 + u(\"output_seconds\") * 1.8) : u(\"dynamic_range\") == \"hdr\" ? tier(\"4K·hdr\", u(\"input_seconds\") * 1.98 + u(\"output_seconds\") * 3.8) : tier(\"4K\", u(\"input_seconds\") * 1.98 + u(\"output_seconds\") * 3.3)",
       "happywan-prime-us": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"seconds\") * 0.45) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.9) : tier(\"1080P\", u(\"seconds\") * 1.8)",
       "happywan-us": "u(\"resolution\") == \"480P\" ? tier(\"480P\", u(\"seconds\") * 0.3) : u(\"resolution\") == \"720P\" ? tier(\"720P\", u(\"seconds\") * 0.6) : tier(\"1080P\", u(\"seconds\") * 1.2)",
       "hy-3d-3.1": "tier(\"base\", u(\"credits\") * 0.12)",
